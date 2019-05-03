@@ -14,7 +14,7 @@ The database you need to edit is hss_lte_db
 
 The following commands input the SIM data to the database. 
 
-1. Change the ‘mcc’, ’mnc’ and ‘msin’ values based on the SIM card information
+1. Change the ’mnc’ to your network code and ‘msin’ value based on the SIM card information.
 
 ```
 INSERT INTO 'subscriber_profile' VALUES 
@@ -28,7 +28,7 @@ INSERT INTO 'subscriber_profile' VALUES
 NULL,NULL,NULL,100000,100000,NULL,NULL);
 ```
 
-2. Change the ‘mcc’, ’mnc’ and ‘msin’ values based on the SIM card information
+2. Change the ’mnc’ to your network code and ‘msin’ value based on the SIM card information.
 
 ```
 INSERT INTO 'pdn_subscription_ctx' VALUES 
@@ -39,7 +39,7 @@ INSERT INTO 'pdn_subscription_ctx' VALUES
 100000,100000,9,15,0x00,0x00,NULL/*served party ip address*/);
 ```
 
-3. Change the ‘imsi’ values based on SIM card information. Change ‘server_addr’ to the public IP address of the VM you have been provided with.
+3. Change the ‘imsi’ value based on SIM card information. Change ‘server_addr’ to the public IP address of the VM you have been provided with.
 
 ```
 INSERT INTO 'mtc_data' VALUES (244510000000005/*imsi*/,
