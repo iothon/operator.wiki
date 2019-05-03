@@ -1,6 +1,6 @@
 ## IoThon operator documentation
 
-To run your own mobile network you will be assigned your own EPC (Evolved Packet Core). The information that comes with it includes the public IP address and login credentials as well as your assigned network code. You'll also need a virtual machine with a public IP provided by the organisers to receive the network traffic.
+To run your own mobile network you will be assigned your own EPC (Evolved Packet Core). The information that comes with it includes the **public IP address** and **login credentials** as well as your assigned **network code (5x)**. You'll also need a virtual machine with a public IP provided by the organisers to receive the network traffic.
 
 Getting started:
 
