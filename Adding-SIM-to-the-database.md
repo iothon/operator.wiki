@@ -17,11 +17,12 @@ The following commands input the SIM data to the database.
 1. Change the ‘mcc’, ’mnc’ and ‘msin’ values based on the SIM card information
 
 ```
-INSERT INTO 'subscriber_profile' VALUES (244/*mcc*/,
+INSERT INTO 'subscriber_profile' VALUES 
+(244/*mcc*/,
 51/*mnc*/,
 0x0000000005/*msin*/,
-358510000251/*msisdn*/
-,0x000102030405060708090A0B0C0D0E0F/*k*/,
+358510000251/*msisdn*/,
+0x000102030405060708090A0B0C0D0E0F/*k*/,
 0xBC2BCE2A23BE2FAE32E4F1B4546004F7/*opc*/,
 0x000000000000/*sqn*/,0x0000000000000000,
 NULL,NULL,NULL,100000,100000,NULL,NULL);
@@ -29,8 +30,19 @@ NULL,NULL,NULL,100000,100000,NULL,NULL);
 
 2. Change the ‘mcc’, ’mnc’ and ‘msin’ values based on the SIM card information
 
-`INSERT INTO 'pdn_subscription_ctx' VALUES (244/*mcc*/,51/*mnc*/,0x0000000005/*msin*/,0,'iot'/*APN*/,0x00,0x00,0x0000,0x00,0x000000000000000000000000,100000,100000,9,15,0x00,0x00,NULL /*served party ip address*/);`
+```
+INSERT INTO 'pdn_subscription_ctx' VALUES 
+(244/*mcc*/,
+51/*mnc*/,
+0x0000000005/*msin*/,
+0,'iot'/*APN*/,0x00,0x00,0x0000,0x00,0x000000000000000000000000,
+100000,100000,9,15,0x00,0x00,NULL/*served party ip address*/);
+```
 
 3. Change the ‘imsi’ values based on SIM card information. Change ‘server_addr’ to the public IP address of the VM you have been provided with.
 
-`INSERT INTO 'mtc_data' VALUES (244510000000005/*imsi*/,"iot_server","195.148.126.XX"/* server_addr*/,1883/* server_port*/);`
+```
+INSERT INTO 'mtc_data' VALUES (244510000000005/*imsi*/,
+"iot_server","195.148.126.XX"/*server_addr*/,
+1883/* server_port*/);
+```
