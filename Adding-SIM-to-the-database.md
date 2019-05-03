@@ -14,6 +14,10 @@ The database you need to edit is hss_lte_db
 
 The following commands input the SIM data to the database. 
 
+**mnc** is your assigned network code
+
+**msin** is 0x followed by the last 10 digits of your IMSI15 code. So for example if your IMSI15 is 244510000000005, your msin is 0x0000000005
+
 1. Change the ’mnc’ to your network code and ‘msin’ value based on the SIM card information.
 
 ```
@@ -21,7 +25,7 @@ INSERT INTO 'subscriber_profile' VALUES
 (244/*mcc*/,
 51/*mnc*/,
 0x0000000005/*msin*/,
-358510000251/*msisdn*/,
+000000000000/*msisdn*/,
 0x000102030405060708090A0B0C0D0E0F/*k*/,
 0xBC2BCE2A23BE2FAE32E4F1B4546004F7/*opc*/,
 0x000000000000/*sqn*/,0x0000000000000000,
