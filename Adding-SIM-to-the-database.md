@@ -46,7 +46,8 @@ INSERT INTO 'pdn_subscription_ctx' VALUES
 3. Change the ‘imsi’ value based on SIM card information. Change ‘server_addr’ to the public IP address of the VM you have been provided with.
 
 ```
-INSERT INTO 'mtc_data' VALUES (244510000000005/*imsi*/,
+INSERT INTO 'mtc_data' VALUES 
+(244510000000005/*imsi*/,
 "iot_server","195.148.126.XX"/*server_addr*/,
 1883/* server_port*/);
 ```
