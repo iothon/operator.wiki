@@ -2,7 +2,7 @@ For writing a SIM card, you need the GRSIMWrite software and a card reader. The 
 
 ## Common parameter
 
-**ICCID**: Starts with 89 358 51, where you can replace 51 with your own network code. The following 11 numbers you can decide yourself.
+**ICCID**: Starts with 89 358 51, replace 51 with your own network code. The following 11 numbers you can decide yourself. NOTE: needs to be unique per SIM!
 
 **PIN1, PUK1, PIN2, and PUK2**: You can decide yourself.
 
@@ -10,7 +10,7 @@ For writing a SIM card, you need the GRSIMWrite software and a card reader. The 
 
 ## GSM/WCDMA/LTE tab
 
-**IMSI15**: Starts with 244 51, where you can replace 51 with your own network code. The following 10 numbers you can decide yourself.
+**IMSI15**: Starts with 244 51, replace 51 with your own network code. The following 10 numbers you can decide yourself. NOTE: needs to be unique per SIM!
 
 **KI**: 000102030405060708090A0B0C0D0E0F
 
