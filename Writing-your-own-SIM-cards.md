@@ -1,4 +1,4 @@
-For writing a SIM card, you need the GRSIMWrite software and a card reader. The software is Windows only and can be run in IoThon laptops. If you want to run it in your own laptop, ask the organisers to provide you a copy.
+For writing a SIM card, you need the GRSIMWrite software and a card reader. The software is Windows only and is available in the organisers laptop. If you want to run it in your own laptop, ask the organisers to provide you a copy.
 
 ## Common parameter
 
