@@ -32,6 +32,6 @@ In the next four fields, replace the 51 in 24451 with your own network code:
 
 **SPN**: Cumucore_iot
 
-After inputting all the parameters, click on **Same with LTE** at the bottom of the tab.
+After inputting all the parameters, click on **Same with LTE** below GSM Parameters.
 
-Finally, click Write Card and your card will be written.
+Finally, click **Write Card** and your card will be written.
