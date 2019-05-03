@@ -16,11 +16,11 @@ The following commands input the SIM data to the database.
 
 1. Change the ‘mcc’, ’mnc’ and ‘msin’ values based on the SIM card information
 
-`INSERT INTO 'subscriber_profile' VALUES (244/*mcc*/,
+```INSERT INTO 'subscriber_profile' VALUES (244/*mcc*/,
 51/*mnc*/,
 0x0000000005/*msin*/
 ,358510000251/*msisdn*/
-,0x000102030405060708090A0B0C0D0E0F/*k*/,0xBC2BCE2A23BE2FAE32E4F1B4546004F7/*opc*/,0x000000000000/*sqn*/,0x0000000000000000,NULL,NULL,NULL,100000,100000,NULL,NULL);`
+,0x000102030405060708090A0B0C0D0E0F/*k*/,0xBC2BCE2A23BE2FAE32E4F1B4546004F7/*opc*/,0x000000000000/*sqn*/,0x0000000000000000,NULL,NULL,NULL,100000,100000,NULL,NULL);```
 
 2. Change the ‘mcc’, ’mnc’ and ‘msin’ values based on the SIM card information
 
