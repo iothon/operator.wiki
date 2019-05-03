@@ -16,10 +16,14 @@ For writing a SIM card, you need the GRSIMWrite software and a card reader. The 
 
 **OP**:	F964BA9478CDC6C72EAF1E95DBC6674A
 
-In the next fields, replace the 51 in 24451 with your own network code.
+In the next four fields, replace the 51 in 24451 with your own network code:
+
 **PLMNwAct**: 24451:4000; 24451:8000; 24451:0080 
+
 **OPLMNwAct**: 24451:4000; 24451:8000; 24451:0080 
+
 **HPLMNwAct**: 24451:4000; 24451:8000; 24451:0080
+
 **EHPLMN**: 24451
 
 **FPLMN**: (leave empty)
